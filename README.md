@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**204** solved · 166 problems · 21 labs · 17 math
+**205** solved · 167 problems · 21 labs · 17 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Perplexity for Language Models](https://www.deep-ml.com/problems/320) | easy | 2026-11-09 | [solution](problems/0320-calculate-perplexity-for-language-models) |
 | [Calculate SVM Margin Width](https://www.deep-ml.com/problems/282) | easy | 2026-09-20 | [solution](problems/0282-calculate-svm-margin-width) |
 | [Calculate Vocabulary Size from Token List](https://www.deep-ml.com/problems/953) | easy | 2026-11-10 | [solution](problems/0953-calculate-vocabulary-size-from-token-list) |
+| [Catastrophic Forgetting on a Two-Task Linear Model](https://www.deep-ml.com/problems/1584) | easy | 2026-12-01 | [solution](problems/1584-catastrophic-forgetting-on-a-two-task-linear-model) |
 | [Compute a Gradient with PyTorch Autograd](https://www.deep-ml.com/problems/884) | easy | 2026-10-10 | [solution](problems/0884-compute-a-gradient-with-pytorch-autograd) |
 | [Compute Multi-class Cross-Entropy Loss](https://www.deep-ml.com/problems/134) | easy | 2026-10-08 | [solution](problems/0134-compute-multi-class-cross-entropy-loss) |
 | [Construct Causal Attention Mask via tril and triu Methods](https://www.deep-ml.com/problems/965) | easy | 2026-11-18 | [solution](problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods) |

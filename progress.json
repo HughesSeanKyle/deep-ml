@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:03:00.472Z",
+  "generated_at": "2026-12-01T05:08:04.871Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2618,6 +2618,19 @@
       "path": "math/0266-measuring-continual-learners-the-accuracy-matrix-bwt-and-fwt",
       "first_solved_at": "2026-11-29T05:02:59.516Z",
       "last_pushed_at": "2026-11-29T05:02:59.516Z"
+    },
+    "problem:1584": {
+      "kind": "problem",
+      "id": "1584",
+      "title": "Catastrophic Forgetting on a Two-Task Linear Model",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1584",
+      "path": "problems/1584-catastrophic-forgetting-on-a-two-task-linear-model",
+      "first_solved_at": "2026-12-01T05:08:03.829Z",
+      "last_pushed_at": "2026-12-01T05:08:03.829Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
