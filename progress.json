@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:08:04.871Z",
+  "generated_at": "2026-12-02T03:57:27.417Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2631,6 +2631,19 @@
       "last_pushed_at": "2026-12-01T05:08:03.829Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:1585": {
+      "kind": "problem",
+      "id": "1585",
+      "title": "Continual Learning Metrics from the Accuracy Matrix",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1585",
+      "path": "problems/1585-continual-learning-metrics-from-the-accuracy-matrix",
+      "first_solved_at": "2026-12-02T03:57:26.261Z",
+      "last_pushed_at": "2026-12-02T03:57:26.261Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
