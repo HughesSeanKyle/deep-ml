@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:10:43.854Z",
+  "generated_at": "2026-12-04T03:35:04.334Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2670,6 +2670,19 @@
       "last_pushed_at": "2026-12-03T06:10:43.084Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:253": {
+      "kind": "problem",
+      "id": "253",
+      "title": "Feature Drift Detection using Population Stability Index",
+      "difficulty": "medium",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/253",
+      "path": "problems/0253-feature-drift-detection-using-population-stability-index",
+      "first_solved_at": "2026-12-04T03:35:03.224Z",
+      "last_pushed_at": "2026-12-04T03:35:03.224Z",
+      "language": "python",
+      "lines": 58
     }
   }
 }
