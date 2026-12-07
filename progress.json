@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:52:15.786Z",
+  "generated_at": "2026-12-07T08:08:15.729Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2722,6 +2722,19 @@
       "last_pushed_at": "2026-12-07T04:52:14.890Z",
       "language": "python",
       "lines": 63
+    },
+    "problem:1590": {
+      "kind": "problem",
+      "id": "1590",
+      "title": "Experience Replay Step with a Mixing Fraction",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1590",
+      "path": "problems/1590-experience-replay-step-with-a-mixing-fraction",
+      "first_solved_at": "2026-12-07T08:08:15.076Z",
+      "last_pushed_at": "2026-12-07T08:08:15.076Z",
+      "language": "python",
+      "lines": 59
     }
   }
 }
