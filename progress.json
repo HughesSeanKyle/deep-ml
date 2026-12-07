@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:17:01.499Z",
+  "generated_at": "2026-12-07T04:52:15.786Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2709,6 +2709,19 @@
       "last_pushed_at": "2026-12-07T04:17:00.733Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:1589": {
+      "kind": "problem",
+      "id": "1589",
+      "title": "Replay Buffers: Reservoir Sampling and a Class-Balanced Ring",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1589",
+      "path": "problems/1589-replay-buffers-reservoir-sampling-and-a-class-balanced-ring",
+      "first_solved_at": "2026-12-07T04:52:14.890Z",
+      "last_pushed_at": "2026-12-07T04:52:14.890Z",
+      "language": "python",
+      "lines": 63
     }
   }
 }

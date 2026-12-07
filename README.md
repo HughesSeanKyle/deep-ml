@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**211** solved · 173 problems · 21 labs · 17 math · 0 intuition
+**212** solved · 174 problems · 21 labs · 17 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -161,6 +161,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Polynomial Regression Fit](https://www.deep-ml.com/problems/801) | medium | 2026-09-16 | [solution](problems/0801-polynomial-regression-fit) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-10-03 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
 | [Reconstruction Error from PCA](https://www.deep-ml.com/problems/353) | medium | 2026-09-18 | [solution](problems/0353-reconstruction-error-from-pca) |
+| [Replay Buffers: Reservoir Sampling and a Class-Balanced Ring](https://www.deep-ml.com/problems/1589) | medium | 2026-12-07 | [solution](problems/1589-replay-buffers-reservoir-sampling-and-a-class-balanced-ring) |
 | [Reservoir Sampling from a Stream](https://www.deep-ml.com/problems/1145) | medium | 2026-12-06 | [solution](problems/1145-reservoir-sampling-from-a-stream) |
 | [Rotary Positional Embeddings (RoPE)](https://www.deep-ml.com/problems/381) | medium | 2026-11-25 | [solution](problems/0381-rotary-positional-embeddings-rope) |
 | [Sample from MLP Character Language Model](https://www.deep-ml.com/problems/991) | medium | 2026-11-17 | [solution](problems/0991-sample-from-mlp-character-language-model) |
