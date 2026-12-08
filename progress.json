@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:44:41.417Z",
+  "generated_at": "2026-12-08T09:08:07.993Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2748,6 +2748,17 @@
       "last_pushed_at": "2026-12-08T04:44:40.566Z",
       "language": "python",
       "lines": 53
+    },
+    "math:265": {
+      "kind": "math",
+      "id": "265",
+      "title": "Elastic Weight Consolidation: A Fisher-Weighted Leash",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/265",
+      "path": "math/0265-elastic-weight-consolidation-a-fisher-weighted-leash",
+      "first_solved_at": "2026-12-08T09:08:06.276Z",
+      "last_pushed_at": "2026-12-08T09:08:06.276Z"
     }
   }
 }
