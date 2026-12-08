@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:08:15.729Z",
+  "generated_at": "2026-12-08T04:44:41.417Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2735,6 +2735,19 @@
       "last_pushed_at": "2026-12-07T08:08:15.076Z",
       "language": "python",
       "lines": 59
+    },
+    "problem:1599": {
+      "kind": "problem",
+      "id": "1599",
+      "title": "Prequential Evaluation of an Online Learner with Drift",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1599",
+      "path": "problems/1599-prequential-evaluation-of-an-online-learner-with-drift",
+      "first_solved_at": "2026-12-08T04:44:40.566Z",
+      "last_pushed_at": "2026-12-08T04:44:40.566Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }
