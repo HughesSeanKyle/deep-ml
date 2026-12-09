@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:53:01.343Z",
+  "generated_at": "2026-12-09T07:49:20.263Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2770,6 +2770,17 @@
       "path": "math/0267-replay-budgets-reservoirs-rings-and-the-mixing-fraction",
       "first_solved_at": "2026-12-09T04:53:00.376Z",
       "last_pushed_at": "2026-12-09T04:53:00.376Z"
+    },
+    "math:597": {
+      "kind": "math",
+      "id": "597",
+      "title": "Measuring a Reasoning Model: pass@1 Over k Samples and cons@64",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/math-problems/597",
+      "path": "math/0597-measuring-a-reasoning-model-pass-1-over-k-samples-and-cons-64",
+      "first_solved_at": "2026-12-09T07:49:19.168Z",
+      "last_pushed_at": "2026-12-09T07:49:19.168Z"
     }
   }
 }
