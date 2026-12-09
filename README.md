@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**215** solved · 176 problems · 21 labs · 18 math · 0 intuition
+**216** solved · 176 problems · 21 labs · 19 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -232,6 +232,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Elastic Weight Consolidation: A Fisher-Weighted Leash](https://www.deep-ml.com/math-problems/265) | medium | 2026-12-08 | [solution](math/0265-elastic-weight-consolidation-a-fisher-weighted-leash) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-09-19 | [solution](math/0042-margins-and-soft-margin-svms) |
 | [Regression Tree Splits as Variance Reduction](https://www.deep-ml.com/math-problems/150) | medium | 2026-11-12 | [solution](math/0150-regression-tree-splits-as-variance-reduction) |
+| [Replay Budgets: Reservoirs, Rings and the Mixing Fraction](https://www.deep-ml.com/math-problems/267) | medium | 2026-12-09 | [solution](math/0267-replay-budgets-reservoirs-rings-and-the-mixing-fraction) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-09-28 | [solution](math/0027-statistical-inference) |
 | [The EM Algorithm](https://www.deep-ml.com/math-problems/41) | medium | 2026-09-28 | [solution](math/0041-the-em-algorithm) |
 | [Bagging, Variance Reduction and Random Forests](https://www.deep-ml.com/math-problems/114) | hard | 2026-10-20 | [solution](math/0114-bagging-variance-reduction-and-random-forests) |
