@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:21:15.834Z",
+  "generated_at": "2026-12-10T08:35:49.384Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2794,6 +2794,19 @@
       "last_pushed_at": "2026-12-10T05:21:14.773Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:1587": {
+      "kind": "problem",
+      "id": "1587",
+      "title": "Online EWC and Synaptic Intelligence Importance",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1587",
+      "path": "problems/1587-online-ewc-and-synaptic-intelligence-importance",
+      "first_solved_at": "2026-12-10T08:35:48.200Z",
+      "last_pushed_at": "2026-12-10T08:35:48.200Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }

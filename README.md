@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**218** solved · 177 problems · 21 labs · 20 math · 0 intuition
+**219** solved · 178 problems · 21 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -157,6 +157,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-10-11 | [solution](problems/1227-numerically-stable-softmax) |
 | [One Adam Update Step](https://www.deep-ml.com/problems/1236) | medium | 2026-10-13 | [solution](problems/1236-one-adam-update-step) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-10-13 | [solution](problems/1219-one-training-step) |
+| [Online EWC and Synaptic Intelligence Importance](https://www.deep-ml.com/problems/1587) | medium | 2026-12-10 | [solution](problems/1587-online-ewc-and-synaptic-intelligence-importance) |
 | [Online Mean and Variance with Welford's Algorithm](https://www.deep-ml.com/problems/1144) | medium | 2026-12-03 | [solution](problems/1144-online-mean-and-variance-with-welford-s-algorithm) |
 | [Overlapping Max Pooling](https://www.deep-ml.com/problems/190) | medium | 2026-10-19 | [solution](problems/0190-overlapping-max-pooling) |
 | [Permutation Feature Importance](https://www.deep-ml.com/problems/812) | medium | 2026-09-22 | [solution](problems/0812-permutation-feature-importance) |
