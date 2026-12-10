@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:49:20.263Z",
+  "generated_at": "2026-12-10T05:21:15.834Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2781,6 +2781,19 @@
       "path": "math/0597-measuring-a-reasoning-model-pass-1-over-k-samples-and-cons-64",
       "first_solved_at": "2026-12-09T07:49:19.168Z",
       "last_pushed_at": "2026-12-09T07:49:19.168Z"
+    },
+    "problem:1586": {
+      "kind": "problem",
+      "id": "1586",
+      "title": "Diagonal Fisher Information and the EWC Penalty",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1586",
+      "path": "problems/1586-diagonal-fisher-information-and-the-ewc-penalty",
+      "first_solved_at": "2026-12-10T05:21:14.773Z",
+      "last_pushed_at": "2026-12-10T05:21:14.773Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
