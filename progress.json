@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:36:27.261Z",
+  "generated_at": "2026-12-11T09:43:38.839Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2820,6 +2820,19 @@
       "last_pushed_at": "2026-12-11T05:36:26.207Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:1591": {
+      "kind": "problem",
+      "id": "1591",
+      "title": "A-GEM: Project the Gradient Away from Forgetting",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1591",
+      "path": "problems/1591-a-gem-project-the-gradient-away-from-forgetting",
+      "first_solved_at": "2026-12-11T09:43:37.882Z",
+      "last_pushed_at": "2026-12-11T09:43:37.882Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
