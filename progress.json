@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:43:38.839Z",
+  "generated_at": "2026-12-12T04:59:23.642Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2833,6 +2833,19 @@
       "last_pushed_at": "2026-12-11T09:43:37.882Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:1593": {
+      "kind": "problem",
+      "id": "1593",
+      "title": "PackNet: Iterative Pruning Masks That Freeze Old Tasks",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1593",
+      "path": "problems/1593-packnet-iterative-pruning-masks-that-freeze-old-tasks",
+      "first_solved_at": "2026-12-12T04:59:22.846Z",
+      "last_pushed_at": "2026-12-12T04:59:22.846Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }

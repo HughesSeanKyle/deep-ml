@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**221** solved · 180 problems · 21 labs · 20 math · 0 intuition
+**222** solved · 181 problems · 21 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -162,6 +162,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Online EWC and Synaptic Intelligence Importance](https://www.deep-ml.com/problems/1587) | medium | 2026-12-10 | [solution](problems/1587-online-ewc-and-synaptic-intelligence-importance) |
 | [Online Mean and Variance with Welford's Algorithm](https://www.deep-ml.com/problems/1144) | medium | 2026-12-03 | [solution](problems/1144-online-mean-and-variance-with-welford-s-algorithm) |
 | [Overlapping Max Pooling](https://www.deep-ml.com/problems/190) | medium | 2026-10-19 | [solution](problems/0190-overlapping-max-pooling) |
+| [PackNet: Iterative Pruning Masks That Freeze Old Tasks](https://www.deep-ml.com/problems/1593) | medium | 2026-12-12 | [solution](problems/1593-packnet-iterative-pruning-masks-that-freeze-old-tasks) |
 | [Permutation Feature Importance](https://www.deep-ml.com/problems/812) | medium | 2026-09-22 | [solution](problems/0812-permutation-feature-importance) |
 | [Polynomial Regression Fit](https://www.deep-ml.com/problems/801) | medium | 2026-09-16 | [solution](problems/0801-polynomial-regression-fit) |
 | [Prequential Evaluation of an Online Learner with Drift](https://www.deep-ml.com/problems/1599) | medium | 2026-12-08 | [solution](problems/1599-prequential-evaluation-of-an-online-learner-with-drift) |
