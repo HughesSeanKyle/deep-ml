@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:59:23.642Z",
+  "generated_at": "2026-12-13T06:24:31.029Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2846,6 +2846,19 @@
       "last_pushed_at": "2026-12-12T04:59:22.846Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:1597": {
+      "kind": "problem",
+      "id": "1597",
+      "title": "Class-Incremental Head: Expanding the Classifier with Bias Correction",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1597",
+      "path": "problems/1597-class-incremental-head-expanding-the-classifier-with-bias-correction",
+      "first_solved_at": "2026-12-13T06:24:30.264Z",
+      "last_pushed_at": "2026-12-13T06:24:30.264Z",
+      "language": "python",
+      "lines": 61
     }
   }
 }
