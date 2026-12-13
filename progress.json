@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:24:31.029Z",
+  "generated_at": "2026-12-13T15:38:44.590Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2859,6 +2859,17 @@
       "last_pushed_at": "2026-12-13T06:24:30.264Z",
       "language": "python",
       "lines": 61
+    },
+    "math:270": {
+      "kind": "math",
+      "id": "270",
+      "title": "Loss of Plasticity: Dormant Units and Continual Backprop",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/270",
+      "path": "math/0270-loss-of-plasticity-dormant-units-and-continual-backprop",
+      "first_solved_at": "2026-12-13T15:38:43.263Z",
+      "last_pushed_at": "2026-12-13T15:38:43.263Z"
     }
   }
 }

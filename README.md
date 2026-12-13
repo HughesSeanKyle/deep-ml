@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**223** solved · 182 problems · 21 labs · 20 math · 0 intuition
+**224** solved · 182 problems · 21 labs · 21 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -236,6 +236,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-09-16 | [solution](math/0039-bias-variance-decomposition) |
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-10-17 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Elastic Weight Consolidation: A Fisher-Weighted Leash](https://www.deep-ml.com/math-problems/265) | medium | 2026-12-08 | [solution](math/0265-elastic-weight-consolidation-a-fisher-weighted-leash) |
+| [Loss of Plasticity: Dormant Units and Continual Backprop](https://www.deep-ml.com/math-problems/270) | medium | 2026-12-13 | [solution](math/0270-loss-of-plasticity-dormant-units-and-continual-backprop) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-09-19 | [solution](math/0042-margins-and-soft-margin-svms) |
 | [Measuring a Reasoning Model: pass@1 Over k Samples and cons@64](https://www.deep-ml.com/math-problems/597) | medium | 2026-12-09 | [solution](math/0597-measuring-a-reasoning-model-pass-1-over-k-samples-and-cons-64) |
 | [Regression Tree Splits as Variance Reduction](https://www.deep-ml.com/math-problems/150) | medium | 2026-11-12 | [solution](math/0150-regression-tree-splits-as-variance-reduction) |
