@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:38:44.590Z",
+  "generated_at": "2026-12-14T07:03:59.176Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2870,6 +2870,19 @@
       "path": "math/0270-loss-of-plasticity-dormant-units-and-continual-backprop",
       "first_solved_at": "2026-12-13T15:38:43.263Z",
       "last_pushed_at": "2026-12-13T15:38:43.263Z"
+    },
+    "problem:1595": {
+      "kind": "problem",
+      "id": "1595",
+      "title": "Loss-of-Plasticity Diagnostics: Dormant Units and Effective Rank",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1595",
+      "path": "problems/1595-loss-of-plasticity-diagnostics-dormant-units-and-effective-rank",
+      "first_solved_at": "2026-12-14T07:03:58.466Z",
+      "last_pushed_at": "2026-12-14T07:03:58.466Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
