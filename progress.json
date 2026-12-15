@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:37:09.419Z",
+  "generated_at": "2026-12-15T08:21:28.816Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2896,6 +2896,17 @@
       "last_pushed_at": "2026-12-15T07:37:08.646Z",
       "language": "python",
       "lines": 78
+    },
+    "math:268": {
+      "kind": "math",
+      "id": "268",
+      "title": "Continual Pretraining of LLMs: Re-warm, Re-decay, Replay",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/268",
+      "path": "math/0268-continual-pretraining-of-llms-re-warm-re-decay-replay",
+      "first_solved_at": "2026-12-15T08:21:28.151Z",
+      "last_pushed_at": "2026-12-15T08:21:28.151Z"
     }
   }
 }

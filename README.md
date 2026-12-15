@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**226** solved · 184 problems · 21 labs · 21 math · 0 intuition
+**227** solved · 184 problems · 21 labs · 22 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -237,6 +237,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-11-11 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-09-16 | [solution](math/0039-bias-variance-decomposition) |
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-10-17 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
+| [Continual Pretraining of LLMs: Re-warm, Re-decay, Replay](https://www.deep-ml.com/math-problems/268) | medium | 2026-12-15 | [solution](math/0268-continual-pretraining-of-llms-re-warm-re-decay-replay) |
 | [Elastic Weight Consolidation: A Fisher-Weighted Leash](https://www.deep-ml.com/math-problems/265) | medium | 2026-12-08 | [solution](math/0265-elastic-weight-consolidation-a-fisher-weighted-leash) |
 | [Loss of Plasticity: Dormant Units and Continual Backprop](https://www.deep-ml.com/math-problems/270) | medium | 2026-12-13 | [solution](math/0270-loss-of-plasticity-dormant-units-and-continual-backprop) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-09-19 | [solution](math/0042-margins-and-soft-margin-svms) |
