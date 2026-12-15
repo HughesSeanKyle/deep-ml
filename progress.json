@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:03:59.176Z",
+  "generated_at": "2026-12-15T07:37:09.419Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2883,6 +2883,19 @@
       "last_pushed_at": "2026-12-14T07:03:58.466Z",
       "language": "python",
       "lines": 46
+    },
+    "problem:1596": {
+      "kind": "problem",
+      "id": "1596",
+      "title": "Continual Backpropagation: Utility Tracking and Unit Reinitialization",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1596",
+      "path": "problems/1596-continual-backpropagation-utility-tracking-and-unit-reinitialization",
+      "first_solved_at": "2026-12-15T07:37:08.646Z",
+      "last_pushed_at": "2026-12-15T07:37:08.646Z",
+      "language": "python",
+      "lines": 78
     }
   }
 }

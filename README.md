@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**225** solved · 183 problems · 21 labs · 21 math · 0 intuition
+**226** solved · 184 problems · 21 labs · 21 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -98,6 +98,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Explained Variance Ratio for PCA](https://www.deep-ml.com/problems/350) | medium | 2026-09-18 | [solution](problems/0350-calculate-explained-variance-ratio-for-pca) |
 | [Calculate Performance Metrics for a Classification Model](https://www.deep-ml.com/problems/77) | medium | 2026-10-01 | [solution](problems/0077-calculate-performance-metrics-for-a-classification-model) |
 | [Class-Incremental Head: Expanding the Classifier with Bias Correction](https://www.deep-ml.com/problems/1597) | medium | 2026-12-13 | [solution](problems/1597-class-incremental-head-expanding-the-classifier-with-bias-correction) |
+| [Continual Backpropagation: Utility Tracking and Unit Reinitialization](https://www.deep-ml.com/problems/1596) | medium | 2026-12-15 | [solution](problems/1596-continual-backpropagation-utility-tracking-and-unit-reinitialization) |
 | [CosineAnnealingLR Learning Rate Scheduler](https://www.deep-ml.com/problems/155) | medium | 2026-10-17 | [solution](problems/0155-cosineannealinglr-learning-rate-scheduler) |
 | [Diagonal Fisher Information and the EWC Penalty](https://www.deep-ml.com/problems/1586) | medium | 2026-12-10 | [solution](problems/1586-diagonal-fisher-information-and-the-ewc-penalty) |
 | [Dropout in Train vs Eval Mode](https://www.deep-ml.com/problems/1230) | medium | 2026-10-16 | [solution](problems/1230-dropout-in-train-vs-eval-mode) |
