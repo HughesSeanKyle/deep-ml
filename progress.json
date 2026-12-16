@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:21:28.816Z",
+  "generated_at": "2026-12-16T05:00:44.693Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2907,6 +2907,19 @@
       "path": "math/0268-continual-pretraining-of-llms-re-warm-re-decay-replay",
       "first_solved_at": "2026-12-15T08:21:28.151Z",
       "last_pushed_at": "2026-12-15T08:21:28.151Z"
+    },
+    "problem:1594": {
+      "kind": "problem",
+      "id": "1594",
+      "title": "Continual Pretraining Schedule: Re-warm, Re-decay and Replay Mix",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1594",
+      "path": "problems/1594-continual-pretraining-schedule-re-warm-re-decay-and-replay-mix",
+      "first_solved_at": "2026-12-16T05:00:43.778Z",
+      "last_pushed_at": "2026-12-16T05:00:43.778Z",
+      "language": "python",
+      "lines": 60
     }
   }
 }
