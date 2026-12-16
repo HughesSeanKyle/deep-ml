@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:00:44.693Z",
+  "generated_at": "2026-12-16T05:26:36.364Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2920,6 +2920,17 @@
       "last_pushed_at": "2026-12-16T05:00:43.778Z",
       "language": "python",
       "lines": 60
+    },
+    "math:269": {
+      "kind": "math",
+      "id": "269",
+      "title": "Task Vectors and TIES: Learning New Skills by Adding Weights",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/269",
+      "path": "math/0269-task-vectors-and-ties-learning-new-skills-by-adding-weights",
+      "first_solved_at": "2026-12-16T05:26:35.594Z",
+      "last_pushed_at": "2026-12-16T05:26:35.594Z"
     }
   }
 }
