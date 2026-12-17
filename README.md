@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**229** solved · 185 problems · 21 labs · 23 math · 0 intuition
+**230** solved · 185 problems · 21 labs · 24 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -243,6 +243,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Loss of Plasticity: Dormant Units and Continual Backprop](https://www.deep-ml.com/math-problems/270) | medium | 2026-12-13 | [solution](math/0270-loss-of-plasticity-dormant-units-and-continual-backprop) |
 | [Margins and Soft-Margin SVMs](https://www.deep-ml.com/math-problems/42) | medium | 2026-09-19 | [solution](math/0042-margins-and-soft-margin-svms) |
 | [Measuring a Reasoning Model: pass@1 Over k Samples and cons@64](https://www.deep-ml.com/math-problems/597) | medium | 2026-12-09 | [solution](math/0597-measuring-a-reasoning-model-pass-1-over-k-samples-and-cons-64) |
+| [Model Soups and Mixture Search: Averaging Checkpoints That Share a Start](https://www.deep-ml.com/math-problems/261) | medium | 2026-12-17 | [solution](math/0261-model-soups-and-mixture-search-averaging-checkpoints-that-share-a-start) |
 | [Regression Tree Splits as Variance Reduction](https://www.deep-ml.com/math-problems/150) | medium | 2026-11-12 | [solution](math/0150-regression-tree-splits-as-variance-reduction) |
 | [Replay Budgets: Reservoirs, Rings and the Mixing Fraction](https://www.deep-ml.com/math-problems/267) | medium | 2026-12-09 | [solution](math/0267-replay-budgets-reservoirs-rings-and-the-mixing-fraction) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-09-28 | [solution](math/0027-statistical-inference) |
