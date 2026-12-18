@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:20:08.279Z",
+  "generated_at": "2026-12-18T05:06:33.775Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2942,6 +2942,19 @@
       "path": "math/0261-model-soups-and-mixture-search-averaging-checkpoints-that-share-a-start",
       "first_solved_at": "2026-12-17T06:20:07.298Z",
       "last_pushed_at": "2026-12-17T06:20:07.298Z"
+    },
+    "problem:1592": {
+      "kind": "problem",
+      "id": "1592",
+      "title": "Task Vectors, Task Arithmetic and TIES Merging",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1592",
+      "path": "problems/1592-task-vectors-task-arithmetic-and-ties-merging",
+      "first_solved_at": "2026-12-18T05:06:33.093Z",
+      "last_pushed_at": "2026-12-18T05:06:33.093Z",
+      "language": "python",
+      "lines": 60
     }
   }
 }
