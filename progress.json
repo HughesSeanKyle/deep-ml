@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:06:55.167Z",
+  "generated_at": "2026-12-20T05:09:16.485Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -2968,6 +2968,17 @@
       "last_pushed_at": "2026-12-20T04:06:53.954Z",
       "language": "python",
       "lines": 58
+    },
+    "math:154": {
+      "kind": "math",
+      "id": "154",
+      "title": "LoRA Parameter and Compute Arithmetic",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/154",
+      "path": "math/0154-lora-parameter-and-compute-arithmetic",
+      "first_solved_at": "2026-12-20T05:09:15.741Z",
+      "last_pushed_at": "2026-12-20T05:09:15.741Z"
     }
   }
 }
