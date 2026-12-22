@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**235** solved · 189 problems · 21 labs · 25 math · 0 intuition
+**236** solved · 190 problems · 21 labs · 25 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -104,6 +104,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Diagonal Fisher Information and the EWC Penalty](https://www.deep-ml.com/problems/1586) | medium | 2026-12-10 | [solution](problems/1586-diagonal-fisher-information-and-the-ewc-penalty) |
 | [Dropout in Train vs Eval Mode](https://www.deep-ml.com/problems/1230) | medium | 2026-10-16 | [solution](problems/1230-dropout-in-train-vs-eval-mode) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-10-13 | [solution](problems/0151-dropout-layer) |
+| [Efficient Task Switching with LoRA Weight Swapping](https://www.deep-ml.com/problems/871) | medium | 2026-12-22 | [solution](problems/0871-efficient-task-switching-with-lora-weight-swapping) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-09-16 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [Elbow Method for K-Means](https://www.deep-ml.com/problems/827) | medium | 2026-09-30 | [solution](problems/0827-elbow-method-for-k-means) |
 | [Experience Replay Implementation](https://www.deep-ml.com/problems/537) | medium | 2026-12-07 | [solution](problems/0537-experience-replay-implementation) |
