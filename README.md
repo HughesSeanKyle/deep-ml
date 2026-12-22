@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**234** solved · 188 problems · 21 labs · 25 math · 0 intuition
+**235** solved · 189 problems · 21 labs · 25 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -154,6 +154,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Learning Curve Generator for Bias-Variance Diagnosis](https://www.deep-ml.com/problems/800) | medium | 2026-09-17 | [solution](problems/0800-learning-curve-generator-for-bias-variance-diagnosis) |
 | [Learning without Forgetting: Distilling the Old Head](https://www.deep-ml.com/problems/1588) | medium | 2026-12-11 | [solution](problems/1588-learning-without-forgetting-distilling-the-old-head) |
 | [Linear Discriminant Analysis (LDA) Binary Classifier](https://www.deep-ml.com/problems/798) | medium | 2026-10-02 | [solution](problems/0798-linear-discriminant-analysis-lda-binary-classifier) |
+| [LoRA-Adapted Linear Projection with Task Switching](https://www.deep-ml.com/problems/870) | medium | 2026-12-22 | [solution](problems/0870-lora-adapted-linear-projection-with-task-switching) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-12-22 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-10-31 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
 | [MLP Character-Level Language Model Forward Pass](https://www.deep-ml.com/problems/989) | medium | 2026-11-16 | [solution](problems/0989-mlp-character-level-language-model-forward-pass) |
