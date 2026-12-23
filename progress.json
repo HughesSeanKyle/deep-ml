@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:25:07.950Z",
+  "generated_at": "2026-12-23T05:15:56.804Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -3018,6 +3018,19 @@
       "last_pushed_at": "2026-12-22T05:25:07.054Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:866": {
+      "kind": "problem",
+      "id": "866",
+      "title": "Merge LoRA Adapter Weights for Zero-Latency Inference",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/866",
+      "path": "problems/0866-merge-lora-adapter-weights-for-zero-latency-inference",
+      "first_solved_at": "2026-12-23T05:15:55.932Z",
+      "last_pushed_at": "2026-12-23T05:15:55.932Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
