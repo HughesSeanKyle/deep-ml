@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**237** solved · 191 problems · 21 labs · 25 math · 0 intuition
+**238** solved · 192 problems · 21 labs · 25 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -175,6 +175,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Permutation Feature Importance](https://www.deep-ml.com/problems/812) | medium | 2026-09-22 | [solution](problems/0812-permutation-feature-importance) |
 | [Polynomial Regression Fit](https://www.deep-ml.com/problems/801) | medium | 2026-09-16 | [solution](problems/0801-polynomial-regression-fit) |
 | [Prequential Evaluation of an Online Learner with Drift](https://www.deep-ml.com/problems/1599) | medium | 2026-12-08 | [solution](problems/1599-prequential-evaluation-of-an-online-learner-with-drift) |
+| [PTX Loss for Catastrophic Forgetting Prevention (RLHF)](https://www.deep-ml.com/problems/232) | medium | 2026-12-23 | [solution](problems/0232-ptx-loss-for-catastrophic-forgetting-prevention-rlhf) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-10-03 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
 | [Reconstruction Error from PCA](https://www.deep-ml.com/problems/353) | medium | 2026-09-18 | [solution](problems/0353-reconstruction-error-from-pca) |
 | [Replay Buffers: Reservoir Sampling and a Class-Balanced Ring](https://www.deep-ml.com/problems/1589) | medium | 2026-12-07 | [solution](problems/1589-replay-buffers-reservoir-sampling-and-a-class-balanced-ring) |

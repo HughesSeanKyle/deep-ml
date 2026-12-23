@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:15:56.804Z",
+  "generated_at": "2026-12-23T06:32:29.443Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -3031,6 +3031,19 @@
       "last_pushed_at": "2026-12-23T05:15:55.932Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:232": {
+      "kind": "problem",
+      "id": "232",
+      "title": "PTX Loss for Catastrophic Forgetting Prevention (RLHF)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/232",
+      "path": "problems/0232-ptx-loss-for-catastrophic-forgetting-prevention-rlhf",
+      "first_solved_at": "2026-12-23T06:32:28.682Z",
+      "last_pushed_at": "2026-12-23T06:32:28.682Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
