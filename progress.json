@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:32:29.443Z",
+  "generated_at": "2026-12-24T03:46:06.669Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -3044,6 +3044,19 @@
       "last_pushed_at": "2026-12-23T06:32:28.682Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:1546": {
+      "kind": "problem",
+      "id": "1546",
+      "title": "Multi-Teacher On-Policy Distillation Objective",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1546",
+      "path": "problems/1546-multi-teacher-on-policy-distillation-objective",
+      "first_solved_at": "2026-12-24T03:46:05.649Z",
+      "last_pushed_at": "2026-12-24T03:46:05.649Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }

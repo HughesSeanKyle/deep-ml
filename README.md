@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**238** solved · 192 problems · 21 labs · 25 math · 0 intuition
+**239** solved · 193 problems · 21 labs · 25 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -163,6 +163,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Model Soups: Uniform, Greedy and the Base-to-Fine-Tuned Interpolation](https://www.deep-ml.com/problems/1577) | medium | 2026-12-20 | [solution](problems/1577-model-soups-uniform-greedy-and-the-base-to-fine-tuned-interpolation) |
 | [Multi-Head Attention via Head Stacking](https://www.deep-ml.com/problems/958) | medium | 2026-11-19 | [solution](problems/0958-multi-head-attention-via-head-stacking) |
 | [Multi-Head Attention with Combined QKV Weight Matrix](https://www.deep-ml.com/problems/959) | medium | 2026-11-20 | [solution](problems/0959-multi-head-attention-with-combined-qkv-weight-matrix) |
+| [Multi-Teacher On-Policy Distillation Objective](https://www.deep-ml.com/problems/1546) | medium | 2026-12-24 | [solution](problems/1546-multi-teacher-on-policy-distillation-objective) |
 | [Multinomial Naive Bayes Classifier](https://www.deep-ml.com/problems/817) | medium | 2026-10-02 | [solution](problems/0817-multinomial-naive-bayes-classifier) |
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-10-17 | [solution](problems/0914-numerically-stable-cross-entropy) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-10-11 | [solution](problems/1227-numerically-stable-softmax) |
