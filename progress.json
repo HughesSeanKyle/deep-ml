@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:46:06.669Z",
+  "generated_at": "2026-12-24T05:04:12.087Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -3057,6 +3057,17 @@
       "last_pushed_at": "2026-12-24T03:46:05.649Z",
       "language": "python",
       "lines": 45
+    },
+    "math:272": {
+      "kind": "math",
+      "id": "272",
+      "title": "Sparse Memory Finetuning: Update Only the Slots the New Data Uses",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/272",
+      "path": "math/0272-sparse-memory-finetuning-update-only-the-slots-the-new-data-uses",
+      "first_solved_at": "2026-12-24T05:04:11.002Z",
+      "last_pushed_at": "2026-12-24T05:04:11.002Z"
     }
   }
 }
