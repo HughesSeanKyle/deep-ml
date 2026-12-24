@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:04:12.087Z",
+  "generated_at": "2026-12-24T05:34:34.674Z",
   "items": {
     "lab:23": {
       "kind": "lab",
@@ -3068,6 +3068,19 @@
       "path": "math/0272-sparse-memory-finetuning-update-only-the-slots-the-new-data-uses",
       "first_solved_at": "2026-12-24T05:04:11.002Z",
       "last_pushed_at": "2026-12-24T05:04:11.002Z"
+    },
+    "problem:1598": {
+      "kind": "problem",
+      "id": "1598",
+      "title": "Sparse Memory Finetuning: TF-IDF Slot Ranking and the Update Mask",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1598",
+      "path": "problems/1598-sparse-memory-finetuning-tf-idf-slot-ranking-and-the-update-mask",
+      "first_solved_at": "2026-12-24T05:34:33.475Z",
+      "last_pushed_at": "2026-12-24T05:34:33.475Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
